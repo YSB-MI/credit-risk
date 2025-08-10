@@ -1,0 +1,10 @@
+# Large Data Files
+*.csv
+
+# Virtual Environment
+venv/
+*.venv
+
+# Python cache
+__pycache__/
+*.pyc
